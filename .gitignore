@@ -1,0 +1,12 @@
+# Quality reports are generated per-project, not tracked in this repo
+quality-reports/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Node (if someone installs something here)
+node_modules/
